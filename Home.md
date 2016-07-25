@@ -11,3 +11,7 @@ Welcome to the front_end_quiz wiki!
 
 1. server使用express。
 2. 考虑使用#来做路由，[reactjs/react-router](https://github.com/reactjs/react-router)。
+
+20160725 update
+1. koa
+2. es6
